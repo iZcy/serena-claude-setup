@@ -11,7 +11,7 @@ This universal setup script configures Serena as an MCP server for Claude Code i
 Clone this repository once:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/serena-claude-setup.git ~/serena-setup
+git clone https://github.com/iZcy/serena-claude-setup.git ~/serena-setup
 ```
 
 ### Use in Any Project
@@ -91,7 +91,7 @@ Claude: Uses find_symbol → Returns only that function → 150 tokens
 For quick setup without cloning:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/serena-claude-setup/main/setup-serena.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/iZcy/serena-claude-setup/main/setup-serena.sh)
 ```
 
 **Note:** We recommend cloning for transparency and offline use.
@@ -186,7 +186,7 @@ For detailed documentation, troubleshooting, and advanced configuration, see:
 
 Share this repository with your developer friends! They can:
 
-1. Clone once: `git clone https://github.com/YOUR_USERNAME/serena-claude-setup.git ~/serena-setup`
+1. Clone once: `git clone https://github.com/iZcy/serena-claude-setup.git ~/serena-setup`
 2. Use in any project: `bash ~/serena-setup/setup-serena.sh`
 3. Save tokens immediately!
 
